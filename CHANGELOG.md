@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.7.3] - 2026-06-01
+
+### Personal build (fork)
+
+- **Removed ads** — deleted the post-login ad gateway and the mobile banner.
+- **Disabled auto-updater** — `createUpdaterArtifacts: false`; no signing key required to build.
+- **Network reliability** — Normal (non-VPN) mode now retries transient errors and respects
+  `FLOOD_WAIT`; added a transient-vs-permanent error classifier so retries fail fast on
+  permanent errors; corrected the DC3 datacenter IP.
+- **CI** — desktop builds (Windows/Linux/macOS) no longer require the updater signing secret.
+
 ## [1.7.0] - 2026-05-29
 
 ### Features & Documentation
