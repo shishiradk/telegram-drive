@@ -1,0 +1,44 @@
+# Node
+node_modules/
+dist/
+.DS_Store
+.env
+
+# Rust
+/app/src-tauri/target/
+/app/src-tauri/gen/
+**/*.rs.bk
+
+# Editors
+.vscode/
+.idea/
+
+# Misc
+CompiledApps/
+*.log
+*.key
+Error.html
+**/LatestError.html
+
+# Android local builds
+/android/
+/app/src-tauri/gen/android/
+*.apk
+*.aab
+.gradle/
+local.properties
+*.keystore
+*.idsig
+*.DMP
+
+# npm cache (caused Windows "filename too long" checkout issues)
+.npm-cache/
+**/.npm-cache/
+
+# Private strategy / business docs — keep OUT of the public repo
+STRATEGY.md
+STRATEGY-APPENDIX.md
+
+# Separate sister project that lives alongside this one
+Telegram-Drive-ForVPNs-main/
+
