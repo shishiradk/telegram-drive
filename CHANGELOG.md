@@ -2,14 +2,18 @@
 
 ## [1.7.3] - 2026-06-01
 
-### Personal build (fork)
+First public release — Telegram Drive for **Windows, macOS (Intel & Apple Silicon), and Linux**.
 
-- **Removed ads** — deleted the post-login ad gateway and the mobile banner.
-- **Disabled auto-updater** — `createUpdaterArtifacts: false`; no signing key required to build.
-- **Network reliability** — Normal (non-VPN) mode now retries transient errors and respects
-  `FLOOD_WAIT`; added a transient-vs-permanent error classifier so retries fail fast on
-  permanent errors; corrected the DC3 datacenter IP.
-- **CI** — desktop builds (Windows/Linux/macOS) no longer require the updater signing secret.
+### Highlights
+
+- **Unlimited storage** backed by your own Telegram account.
+- **Media streaming** for video & audio, plus a built-in PDF viewer.
+- **Folders, drag-and-drop, and thumbnails**, with a virtual-scrolling grid that stays smooth
+  across thousands of files.
+- **Shareable links** with optional password and expiry.
+- **Proxy & VPN support** (SOCKS5 / MTProto) with improved reliability on restricted or
+  high-latency connections.
+- **Cross-platform** desktop builds.
 
 ## [1.7.0] - 2026-05-29
 
