@@ -1,195 +1,194 @@
 # Telegram Drive
 
-**Telegram Drive** is an open-source, cross-platform desktop application that turns
-your Telegram account into an unlimited, secure cloud storage drive. Built with
-**Tauri**, **Rust**, and **React**.
+**Turn your Telegram account into unlimited, private cloud storage.** A fast, cross‑platform
+desktop and Android app — built with **Tauri**, **Rust**, and **React** — that gives your
+Telegram cloud a familiar file‑explorer interface.
 
 <div align="center">
 
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-blue)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20MacOS%20%7C%20Linux-blue)]()
-[![Downloads](https://img.shields.io/badge/downloads-20k-blue)](https://github.com/caamer20/telegram-drive/releases)
-[![oosmetrics](https://api.oosmetrics.com/api/v1/badge/achievement/ae8e5a6b-e815-4799-a408-4a59980cf9c8.svg)](https://oosmetrics.com/repo/caamer20/Telegram-Drive)
-[![oosmetrics](https://api.oosmetrics.com/api/v1/badge/achievement/029fb97b-a54a-4566-a1eb-aa1a5039065d.svg)](https://oosmetrics.com/repo/caamer20/Telegram-Drive)
-[![oosmetrics](https://api.oosmetrics.com/api/v1/badge/achievement/2aa6f3f9-fd8a-4523-bd73-6625ee6a948a.svg)](https://oosmetrics.com/repo/caamer20/Telegram-Drive)
+[![Built with Tauri](https://img.shields.io/badge/built%20with-Tauri%202-24C8DB)](https://tauri.app)
 
 </div>
 
 ![Auth Screen](screenshots/AuthScreen.png)
 
-##  What is Telegram Drive?
+---
 
-Telegram Drive leverages the Telegram API to allow you to upload, organize, and manage files directly on Telegram's servers. It treats your "Saved Messages" and created Channels as folders, giving you a familiar file explorer interface for your Telegram cloud.
+## What is it?
 
-###  Key Features
+Telegram Drive uses your **own** Telegram account as the storage backend. Your "Saved Messages"
+and the private channels you create show up as **folders**, and every file you upload is stored as
+a **message** on Telegram's servers. You get a clean desktop/mobile UI on top of storage that is
+effectively unlimited and free.
 
-*   **Unlimited Cloud Storage**: Utilizing Telegram's generous cloud infrastructure.
-*   **High Performance Grid**: Virtual scrolling handles folders with thousands of files instantly.
-*   **Auto-Updates**: Seamless updates for Windows, macOS, and Linux.
-*   **Media Streaming**: Stream video and audio files directly without downloading.
-*   **PDF Viewer:** Built-in PDF support with infinite scrolling for seamless document reading.
-*   **Drag & Drop**: Intuitive drag-and-drop upload and file management.
-*   **Thumbnail Previews**: Inline thumbnails for images and media files.
-*   **Folder Management**: Create "Folders" (private Telegram Channels) to organize content.
-*   **Shareable Links**: Generate direct download links with optional password protection and expiration, and revoke access anytime from the dashboard. Also supports copying native Telegram message links for files in public channels.
-*   **REST API for AI Integration**: Secure local API (off by default) with configurable port and API key auth. OpenAPI spec for seamless LLM and tool integration.
-*   **Proxy Support**: Native integration for SOCKS5 and MTProto proxies to bypass regional restrictions and secure your traffic.
-*   **VPN Optimizer**: Aggressive network tuning including bandwidth throttling, adjustable transfer chunk sizing, and adaptive keep-alives to ensure maximum stability on high-latency connections.
-*   **Privacy Focused**: API keys and data stay local. No third-party servers.
-*   **Cross-Platform**: Native apps for macOS (Intel/ARM), Windows, Linux and Android.
+Everything runs **on your device** — your Telegram session never leaves your computer, and your
+files go directly between you and Telegram. There is no middle‑man server.
 
-## 📱 Android (Pre‑built, Unsigned APK)
-
-A pre-built **unsigned APK** is available for Android sideloading via the [v2.1.5-android release](https://github.com/caamer20/Telegram-Drive/releases/tag/Androidv2.1.5beta).
-
-> [!WARNING]
-> This APK is **not signed** and is **not available on the Google Play Store**. You must enable "Install from Unknown Sources" on your device to install it. This build contains **Google AdMob banner ads** to support development.
-
-### How to Sideload
-
-1. Download `Telegram-Drive-v2.1.0-beta.apk` from the [v2.1.5-android release](https://github.com/caamer20/Telegram-Drive/releases/tag/Androidv2.1.5beta).
-2. On your Android device, go to **Settings → Apps → Special App Access → Install unknown apps** and allow your browser or file manager.
-3. Open the downloaded APK and tap **Install**.
-4. Enter your Telegram API credentials on first launch (same as the desktop app).
-
-> [!NOTE]
-> - **Compatibility**: Requires **Android 7.0 (API level 24)** or higher.
-> - **Android 15+ Installation**: If you encounter blocks or security restrictions when installing on Android 15+ emulator/device, bypass it using ADB:
->   ```bash
->   adb install --bypass-low-target-sdk-block Telegram-Drive-v2.1.0-beta.apk
->   ```
-> - The Android build is a **community/beta release** compiled locally. The desktop app (Windows/macOS/Linux) remains the primary supported platform, built and signed automatically by GitHub CI.
+> **Per‑file size:** Telegram allows up to **2 GB** per file (**4 GB** with Telegram Premium).
+> Total storage is uncapped.
 
 ---
 
-##  Screenshots
+## ✨ Features
 
-### Desktop App
-
-| Dashboard | File Preview |
-|-----------|--------------|
-| ![Dashboard](screenshots/DashboardWithFiles.png) | ![Preview](screenshots/ImagePreview.png) |
-
-| Grid View | Authentication |
-|-----------|----------------|
-| ![Dark Mode](screenshots/DarkModeGrid.png) | ![Login](screenshots/LoginScreen.png) |
-
-| Audio Playback | Video Playback |
-|----------------|----------------|
-| ![Audio Playback](screenshots/AudioPlayback.png) | ![Video Playback](screenshots/VideoPlayback.png) |
-
-| Auth Code Screen | Upload Example |
-|------------------|-------------|
-| ![Auth Code Screen](screenshots/AuthCodeScreen.png) | ![Upload Example](screenshots/UploadExample.png) |
-
-| Folder Creation | Folder List View |
-|-----------------|------------------|
-| ![Folder Creation](screenshots/FolderCreation.png) | ![Folder List View](screenshots/FolderListView.png) |
-
-### Android App
-
-| Home Screen | Splash Screen | Dark Mode Folder View |
-|-------------|---------------|-----------------------|
-| ![Home Screen](screenshots/AndroidHomeScreenWithIcon.png) | ![Splash Screen](screenshots/AndroidTelegram-DriveSplash.png) | ![Dark Mode Folder View](screenshots/AndroidDarkModeFolderView.png) |
-
-| Folder List | Transfer Queue | Settings Page |
-|-------------|----------------|---------------|
-| ![Folder List](screenshots/AndroidFolderList.png) | ![Transfer Queue](screenshots/AndroidTransferQue.png) | ![Settings Page](screenshots/AndroidSettingsPage.png) |
-
-##  Tech Stack
-
-*   **Frontend**: React, TypeScript, TailwindCSS, Framer Motion
-*   **Backend**: Rust (Tauri), Grammers (Telegram Client)
-*   **Build Tool**: Vite
-
-
-##  Getting Started
-
-### Prerequisites
-
-*   **Node.js (v18+)**: [Download here](https://nodejs.org/)
-*   **Rust (latest stable)**: Required to compile the Tauri backend. Install via [rustup](https://rustup.rs/):
-    *   **macOS/Linux:** `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
-    *   **Windows:** Download and run `rustup-init.exe` from [rustup.rs](https://rustup.rs/)
-    *   *Verify installation:* run `rustc --version` and `cargo --version` in your terminal.
-*   **OS-Specific Build Tools for Tauri**: 
-    *   **macOS:** Xcode Command Line Tools (`xcode-select --install`).
-    *   **Linux (Ubuntu/Debian):** `sudo apt update && sudo apt install libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev`
-    *   **Windows (CRITICAL):** You **must** install the [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/). During installation, select the **"Desktop development with C++"** workload. Without this, you will get a `linker 'link.exe' not found` error.
-    *   **Windows (WebView2):** Windows 10/11 users usually have this pre-installed. If not, download the [WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section).
-    *   *Reference:* See the official [Tauri v2 Prerequisites Guide](https://v2.tauri.app/start/prerequisites/) for detailed instructions.
-*   **Telegram API Credentials**: You need your own API ID and API Hash to communicate with Telegram's servers.
-    1. Log into [my.telegram.org](https://my.telegram.org).
-    2. Go to "API development tools" and create a new application to get your `api_id` and `api_hash`.
-
-> [!NOTE]  
-> **First-run Compile Time:** The initial build (`npm run tauri dev` or `npm run tauri build`) will download and compile over 300 Rust crates. This process can take **5 to 15 minutes** depending on your hardware. Subsequent builds will be much faster.
-
-> [!TIP]
-> **NPM Vulnerabilities:** You may see vulnerability warnings during `npm install`. These are usually related to build tools and dev dependencies. You can optionally run `npm audit fix`, but it is not strictly required to run the app.
-
-### Installation
-
-1.  **Clone the repository**
-    ```bash
-    git clone https://github.com/caamer20/Telegram-Drive.git
-    cd Telegram-Drive
-    ```
-
-2.  **Install Dependencies**
-    ```bash
-    cd app
-    npm install
-    ```
-
-3.  **Run in Development Mode**
-    ```bash
-    npm run tauri dev
-    ```
-
-4.  **Build/Compile**
-    ```bash
-    npm run tauri build
-    ```
-
-##  Open Source & License
-
-This project is **Free and Open Source Software**. You are free to use, modify, and distribute it.
-
-Licensed under the **MIT License**.
+- **Unlimited storage** — backed by Telegram's cloud.
+- **Folders** — organize files into private Telegram channels.
+- **Drag & drop** uploads and downloads, with a live transfer queue.
+- **Media streaming** — play video and audio directly, without downloading first.
+- **Built‑in PDF viewer** and inline image thumbnails.
+- **High‑performance grid** — virtual scrolling stays smooth with thousands of files.
+- **Shareable links** — generate download links with optional password and expiry; copy native
+  `t.me` links for files in public channels.
+- **Proxy & VPN support** — SOCKS5 / MTProto proxies and network tuning for restricted or
+  high‑latency connections.
+- **Local REST API** (off by default) — an OpenAPI‑documented API for automating your files or
+  wiring them into other tools.
+- **Cross‑platform** — Windows, macOS (Intel & Apple Silicon), Linux, and Android.
+- **Light & dark themes.**
 
 ---
-*Disclaimer: This application is not affiliated with Telegram FZ-LLC. Use responsibly and in accordance with Telegram's Terms of Service.*
 
-If you're looking for a version of this app that's optimized for VPNs check out this repo:
-https://github.com/caamer20/Telegram-Drive-ForVPNs
+## ⬇️ Download & Install
 
-<div align="center">
-  <!-- PayPal -->
-  <div style="margin: 15px 0;">
-    <a href="https://www.paypal.me/Caamer20">
-      <img src="https://raw.githubusercontent.com/stefan-niedermann/paypal-donate-button/master/paypal-donate-button.png" alt="Donate with PayPal" width="200">
-    </a>
-    <div style="font-size: 14px; margin-top: 8px;">paypal.me/Caamer20</div>
-  </div>
+Grab the latest build for your OS from the **[Releases page →](https://github.com/shishiradk/telegram-drive/releases/latest)**
 
-  <!-- Litecoin -->
-  <div style="margin: 15px 0;">
-    <a href="litecoin:ltc1q6wkr5ac4u0pxx4hx7xgwn0gsaku25ws0df73rp">
-      <img src="https://img.shields.io/badge/Donate-LTC-345D9D?style=for-the-badge&logo=litecoin&logoColor=white" alt="Donate LTC">
-    </a>
-    <div style="font-family: monospace; font-size: 13px; margin-top: 8px; word-break: break-all;">
-      ltc1q6wkr5ac4u0pxx4hx7xgwn0gsaku25ws0df73rp
-    </div>
-  </div>
+| OS | Download | |
+|----|----------|--|
+| **Windows** | `…_x64-setup.exe` (installer) or `…_x64_en-US.msi` | |
+| **macOS — Apple Silicon** (M1–M4) | `…_aarch64.dmg` | |
+| **macOS — Intel** | `…_x64.dmg` | |
+| **Linux** | `…_amd64.AppImage` (portable), `…_amd64.deb`, or `…_x86_64.rpm` | |
+| **Android** | sideload the `.apk` (arm64) — see [Android](#-android) | |
 
-  <!-- Bitcoin -->
-  <div style="margin: 15px 0;">
-    <a href="bitcoin:bc1q5pt7m2fk6w0dzsnf6vvd5k6nw5k44785286ujy">
-      <img src="https://img.shields.io/badge/Donate-BTC-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Donate BTC">
-    </a>
-    <div style="font-family: monospace; font-size: 13px; margin-top: 8px; word-break: break-all;">
-      bc1q5pt7m2fk6w0dzsnf6vvd5k6nw5k44785286ujy
-    </div>
-  </div>
-</div>
+### First launch — read this
+
+These builds are **not code‑signed**, so the first time you open the app your OS will show a
+caution prompt. This is a reputation/trust prompt, **not** a virus warning — it appears for any
+new, independently‑built app. To proceed:
+
+- **Windows** — if you see *"…isn't commonly downloaded"* in the browser, choose **Keep**. If
+  *"Windows protected your PC"* appears when you run it, click **More info → Run anyway**.
+- **macOS** — **right‑click (or Control‑click) the app → Open**, then click **Open** in the dialog.
+  (Double‑clicking the first time will be blocked by Gatekeeper.)
+
+After the first launch, the app opens normally.
+
+---
+
+## 🚀 Getting started (using the app)
+
+You need your own Telegram **API ID** and **API Hash** (free). They identify your app to Telegram
+and stay on your device.
+
+1. Go to **[my.telegram.org](https://my.telegram.org)** and log in with your phone number.
+2. Open **"API development tools"** and create an application:
+   - **App title / Short name:** anything (e.g. `My Drive` / `mydrive`)
+   - **Platform:** Desktop
+   - **URL / Description:** optional
+3. Copy the **`api_id`** (a number) and **`api_hash`** (a long string).
+4. Launch Telegram Drive → paste both on the setup screen → **Configure**.
+5. Sign in:
+   - **QR code** (easiest): on your phone, **Telegram → Settings → Devices → Link Desktop Device**, then scan.
+   - **or Phone number:** enter it in full international format (country code, no spaces, no leading
+     zero — e.g. `+12025550123`), then the login code, and your 2FA "cloud password" if you have one.
+
+You're in — create a folder, upload a file, and you're using your Telegram cloud as a drive.
+
+---
+
+## 📱 Android
+
+Android is supported as a **sideloaded APK** (no Play Store). On your phone:
+
+1. Download the `.apk` (arm64) to the device.
+2. When prompted, **allow installing from this source**.
+3. Tap **Install**, open the app, and log in with your `api_id` / `api_hash` (or QR).
+
+> Requires **Android 7.0 (API 24)** or newer, on a 64‑bit (arm64) device — which is virtually all
+> modern phones.
+
+---
+
+## 🛠️ Build from source
+
+**Prerequisites**
+
+- **Node.js 18+** — <https://nodejs.org>
+- **Rust (stable)** — <https://rustup.rs>
+- **OS build tools for Tauri:**
+  - **Windows:** Visual Studio **Build Tools** with the *"Desktop development with C++"* workload, and the WebView2 runtime (preinstalled on Windows 10/11).
+  - **macOS:** Xcode Command Line Tools — `xcode-select --install`.
+  - **Linux (Debian/Ubuntu):** `sudo apt install libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev`
+- See the [Tauri v2 prerequisites](https://v2.tauri.app/start/prerequisites/) for details.
+
+**Run & build**
+
+```bash
+git clone https://github.com/shishiradk/telegram-drive.git
+cd telegram-drive/app
+
+npm install            # install JS dependencies
+npm run tauri dev      # run in development (first build compiles ~600 crates: 5–15 min)
+npm run tauri build    # produce a production installer in src-tauri/target/release/bundle/
+```
+
+**Android build** (requires the Android SDK + NDK and a JDK 17+; e.g. via Android Studio):
+
+```bash
+npm run tauri android init
+npm run tauri -- android build --debug --target aarch64 --apk true
+# APK output: src-tauri/gen/android/app/build/outputs/apk/
+```
+
+> On Windows, the Android build needs **Developer Mode** enabled (Settings → For developers) so it
+> can create the symlink it uses for the native library.
+
+---
+
+## 📦 Releasing (for maintainers)
+
+Releases are built automatically in the cloud by **GitHub Actions**. To cut a new release:
+
+```bash
+git tag v1.7.4
+git push origin v1.7.4
+```
+
+This builds **Windows, Linux, and macOS (Intel + Apple Silicon)** in parallel and publishes a
+GitHub Release with all installers attached — no Mac hardware required. See
+[`.github/workflows/release.yml`](.github/workflows/release.yml).
+
+---
+
+## How it works
+
+- **Folders = Telegram channels**, **files = messages.** The app talks to Telegram's MTProto API
+  via the [grammers](https://github.com/Lonami/grammers) Rust client.
+- Your session is stored **only on your device** (an SQLite session file) and is removed on logout.
+- A small local server handles **media streaming** (HTTP range requests) so video/audio play
+  without a full download.
+
+## Tech stack
+
+- **Frontend:** React, TypeScript, TailwindCSS, Framer Motion (Vite)
+- **Backend:** Rust + Tauri 2, grammers (Telegram client), Actix‑web (local API / streaming)
+- **Mobile:** Tauri Android
+
+---
+
+## Privacy
+
+Your API credentials and Telegram session are stored **locally** and are never sent to any
+third‑party server. All file transfers happen directly between your device and Telegram.
+
+## Disclaimer
+
+This application is **not affiliated with, endorsed by, or sponsored by Telegram FZ‑LLC**. It uses
+the public Telegram API. Use it responsibly and in accordance with [Telegram's Terms of Service](https://telegram.org/tos)
+and [API Terms](https://core.telegram.org/api/terms).
+
+## License
+
+Released under the **[MIT License](LICENSE)**.
